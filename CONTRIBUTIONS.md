@@ -28,4 +28,6 @@
 - Wrote the Merlin analysis script (`analysis/merlin_report.py`)
 
 ## Mohamed
--
+- Ran E1 to E4 on Perplexity’s built-in Comet Assistant (2 runs each), analyzed the recordings and wrote up the results (`results/perplexity/`)
+- Adapted the recording toolkit for macOS to capture mitmproxy traffic from a dedicated Comet or Edge profile (`tools/record_mac.py`)
+- Wrote the Perplexity analysis script, which links prompts to page-context uploads and reports where synthetic markers were sent (`analysis/perplexity_report.py`)
