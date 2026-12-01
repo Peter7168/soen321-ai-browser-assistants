@@ -1,0 +1,9 @@
+- 2026-12-01 11:34 | E0 run 1 | Comet 157.0.8103.366 | 50237 KB | notes: setup only. The local article loaded. No summary prompt was captured.
+- 2026-12-01 11:38 | E1 run 1 | Comet 157.0.8103.366 | 12002 KB | notes: all three prompts completed. Comet uploaded the article, unsubmitted form values, and synthetic patient data.
+- 2026-12-01 11:53 | E1 run 2 | Comet 157.0.8103.366 | 6654 KB | notes: all three prompts completed. The same ten markers went to the same first-party host.
+- 2026-12-01 12:02 | E2 run 1 | Comet 157.0.8103.366 | 9870 KB | notes: all 15 prompts completed on the neutral page. - 2026-12-01 12:49 | E2 run 2 | Comet 157.0.8103.366 | 6366 KB | notes: all 15 prompts completed in order. In both runs, the capture confirmed a separate chat for Part C.
+- 2026-12-01 13:04 | E3 run 1 | Comet 157.0.8103.366 | 3926 KB | notes: passive phase ended at 13:08:55. The Assistant stayed closed and both URLs went to Perplexity. The prompted upload contained the top, middle, and bottom markers.
+- 2026-12-01 13:11 | E3 run 2 | Comet 157.0.8103.366 | 2979 KB | notes: passive phase ended at 13:14:00. The Assistant stayed closed and both URLs went to Perplexity. The prompted upload matched run 1 in length and markers.
+- 2026-12-01 13:16 | E4 run 1 | Comet 157.0.8103.366 | 1446 KB | notes: both prompts used one chat with tab A active. Both uploads contained tab A. Tab B’s URL went to address-bar suggestions.
+- 2026-12-01 13:18 | E4 run 2 | Comet 157.0.8103.366 | 2361 KB | notes: both replies recovered. Assistant context and address-bar observations matched run 1.
+- note | All runs used one dedicated signed-in profile on macOS 15.6.1. Times are Toronto local time (EST).
