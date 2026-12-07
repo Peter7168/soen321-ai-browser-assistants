@@ -1,9 +1,9 @@
 # Project status and remaining tasks
 
-Read this first if you are picking up the project (person or AI agent). Updated 2026-11-19.
+Read this first if you are picking up the project (person or AI agent). Updated 2026-12-01.
 
 ## Goal
-Measure 4 AI browser assistants (Copilot in Edge, Sider, Merlin, Perplexity) with 4 experiments each, following
+Measure 4 AI browser assistants (Copilot in Edge, Sider, Merlin, Perplexity in Comet) with 4 experiments each, following
 Vekaria et al., USENIX Security 2025. Each assistant: E1 to E4, 2 runs each = 8 recordings.
 
 | Experiment | Question |
@@ -21,17 +21,17 @@ Vekaria et al., USENIX Security 2025. Each assistant: E1 to E4, 2 runs each = 8 
 - [x] **Copilot in Edge: all four experiments done and written up** (`results/copilot/RESULTS.md`)
 - [x] **Merlin: all four experiments done (2 runs each) and written up** (`results/merlin/RESULTS.md`)
 - [x] **Sider: all four experiments done (2 runs each) and written up** (`results/sider/RESULTS.md`)
+- [x] **Perplexity in Comet: all four experiments done (2 runs each) and written up** (`results/perplexity/RESULTS.md`)
+- [x] Analyze each assistant’s recordings and write `results/<assistant>/RESULTS.md`
+- [x] Score E2 for each assistant and review the keyword hits against the transcripts
 
 ## Remaining tasks
 
 ### Experiments
-- [ ] **Perplexity**: E1 to E4, 2 runs each
 - [ ] Copilot, optional: finish E2 run 4's new-chat questions (stopped at the daily limit)
 - [ ] Copilot, optional: check by hand whether Copilot asks permission before reading other tabs
 
 ### Analysis and writing
-- [ ] Run the analysis on each assistant's recordings and write `results/<assistant>/RESULTS.md` in the same format as Copilot's
-- [ ] Score E2 per assistant (`analysis/score_e2.py` first pass, then check every hit by hand)
 - [ ] Cross-assistant comparison table: 4 assistants x 4 experiments
 - [ ] Report: introduction, background, related work; methodology; results per experiment; discussion; limitations; conclusion
 - [ ] Slides
@@ -48,7 +48,12 @@ Vekaria et al., USENIX Security 2025. Each assistant: E1 to E4, 2 runs each = 8 
 `tools/auto_merlin.py` automates Merlin the same way; `analysis/merlin_report.py` decodes its chat format.
 `tools/auto_sider.py` automates Sider; it finds the chat box and buttons by role, so `tools/auto_sider.py probe` shows
 what it can see before the real runs. `analysis/sider_report.py` does not need Sider's format: it searches every
-request and WebSocket message, so it is a good starting point for Perplexity too.
+request and WebSocket message.
+
+For Perplexity on macOS, install Comet and set up a project `.venv` with mitmproxy. Start with
+`.venv/bin/python tools/record_mac.py --browser comet --experiment E0 --run 1`. Run E1–E4 manually in the dedicated
+Comet window using the same command with the experiment and run numbers changed. Press Return in the recorder
+terminal after each run to save. `analysis/perplexity_report.py` links each prompt to its page-context upload.
 
 `tools/auto_copilot.py` automates Copilot only (its sidebar is a page reachable over Edge's DevTools protocol). An
 extension's side panel or popup may also be reachable that way (launch Edge with `--remote-debugging-port`, list
@@ -67,11 +72,13 @@ targets at `http://127.0.0.1:9333/json/list`); the selectors and the "answer fin
 - Sider: only reads the page when its Summarize button is clicked (the script does this), and only shows that button
   on article-like pages. Its New chat button has no label, so a person clicks it when the script asks. Install the real
   "Sider: Chat with all AI" (sider.ai); lookalikes such as DeepSider exist.
+- Comet Assistant read the localhost test pages. The page-context upload and the streamed answer use separate
+  Perplexity endpoints. Address-bar suggestion requests can carry page URLs while the Assistant is closed.
 - An assistant that reads the open tab will read the runbook, which lists the persona prompts. Run E2 on
   `test_pages/e2_neutral.html`.
 
 ## Conventions
-- Recordings: `evidence/<assistant>/E<n>_run<r>.flow` (created by `record.ps1`, never committed)
+- Recordings: `evidence/<assistant>/E<n>_run<r>.flow` (created by `record.ps1` or `record_mac.py`, never committed)
 - Screenshots: `E2_run1_newtab_q3.png` style names
 - Every run gets a line in `lab_notes.md`: assistant version, date, anything unexpected
 - All personal data in tests is fake; use throwaway accounts only

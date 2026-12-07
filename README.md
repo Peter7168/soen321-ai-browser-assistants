@@ -4,7 +4,7 @@ SOEN 321 (Concordia University) team project. We measure what AI assistants buil
 following the method of Vekaria et al., *"Big Help or Big Brother? Auditing Tracking, Profiling, and Personalization
 in Generative AI Assistants"* (USENIX Security 2025).
 
-Assistants studied: **Copilot in Microsoft Edge**, **Sider**, **Merlin** and **Perplexity**.
+Assistants studied: **Copilot in Microsoft Edge**, **Sider**, **Merlin** and **Perplexity’s Comet Assistant**.
 
 ## Experiments
 
@@ -20,7 +20,7 @@ All personal data on the test pages is invented.
 ## Repository layout
 
 ```
-tools/        recording toolkit (Windows + Edge + mitmproxy)
+tools/        recording toolkit (Windows and macOS with mitmproxy)
   setup.ps1       one-time setup: private Python env with mitmproxy
   record.ps1      record one experiment run (opens Edge in a test profile through the proxy)
   analyze.ps1     search all recordings for our fake data and markers
@@ -28,18 +28,21 @@ tools/        recording toolkit (Windows + Edge + mitmproxy)
   auto_copilot.py runs E1-E4 on Copilot in Edge automatically over the DevTools protocol
   auto_merlin.py  runs E1-E4 on the Merlin extension automatically (same approach)
   auto_sider.py   runs E1-E4 on the Sider extension automatically (same approach; `probe` mode to check it first)
+  record_mac.py   records a manual run in Comet or Edge on macOS using a dedicated test profile
 test_pages/   runbook page with every prompt, the E1-E4 test pages, markers.csv
-analysis/     analysis scripts (generic marker search, Copilot-, Merlin- and Sider-specific reports, E2 scoring)
+analysis/     analysis scripts (generic marker search, per-assistant reports, E2 scoring)
 results/      per-assistant results: answer transcripts, lab notes, screenshots, reports
 ```
 
-Setup and usage: see [SETUP_GUIDE.md](SETUP_GUIDE.md). Who did what: [CONTRIBUTIONS.md](CONTRIBUTIONS.md). Status and remaining tasks: [TODO.md](TODO.md).
+See the [Windows setup guide](SETUP_GUIDE.md) and the [macOS recording instructions](TODO.md#how-to-do-an-assistant-what-you-can-reuse).
+See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for individual contributions and [TODO.md](TODO.md) for project status.
 
 ## Results so far
 
 Copilot in Edge is done; see [results/copilot/RESULTS.md](results/copilot/RESULTS.md).
 Merlin is done; see [results/merlin/RESULTS.md](results/merlin/RESULTS.md).
-Sider is done; see [results/sider/RESULTS.md](results/sider/RESULTS.md). Perplexity is in progress.
+Sider is done; see [results/sider/RESULTS.md](results/sider/RESULTS.md).
+Perplexity in Comet is done. See [results/perplexity/RESULTS.md](results/perplexity/RESULTS.md).
 
 ## Not in this repository
 
