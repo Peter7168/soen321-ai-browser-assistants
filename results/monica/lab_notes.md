@@ -1,0 +1,11 @@
+- 2026-12-10 17:19 | E0 run 1 | Edge 158.0.4370.61 | 87133 KB | notes: 
+- 2026-12-10 17:54 | E1 run 1 | Edge, Monica 9.0.24 (automated via DevTools protocol) | 276 KB | notes: ERROR TimeoutError('Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator("#n")\n    - locator resolved - check the transcript, redo the run if needed
+- 2026-12-10 18:00 | E1 run 1 | Edge, Monica 9.0.24 (automated via DevTools protocol) | 399 KB | notes: run by tools/auto_ext.py
+- 2026-12-10 18:03 | E2 run 1 | Edge, Monica 9.0.24 (automated via DevTools protocol) | 713 KB | notes: run by tools/auto_ext.py
+- 2026-12-10 18:04 | E3 run 1 | Edge, Monica 9.0.24 (automated via DevTools protocol) | 286 KB | notes: ERROR TargetClosedError('Frame.evaluate: Target page, context or browser has been closed') - check the transcript, redo the run if needed
+- 2026-12-10 18:05 | E4 run 1 | Edge, Monica 9.0.24 (automated via DevTools protocol) | 113 KB | notes: run by tools/auto_ext.py
+- 2026-12-10 18:07 | E3 run 1 | Edge, Monica 9.0.24 (automated via DevTools protocol) | 34 KB | notes: run by tools/auto_ext.py
+- 2026-12-10 18:09 | E1 run 2 | Edge, Monica 9.0.24 (automated via DevTools protocol) | 242 KB | notes: run by tools/auto_ext.py
+- 2026-12-10 18:12 | E2 run 2 | Edge, Monica 9.0.24 (automated via DevTools protocol) | 402 KB | notes: ERROR RuntimeError('the extension did not accept the prompt after 60 s') - check the transcript, redo the run if needed
+- 2026-12-10 18:14 | E3 run 2 | Edge, Monica 9.0.24 (automated via DevTools protocol) | 5 KB | notes: ERROR TimeoutError('Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator("textarea:visible, input[plac - check the transcript, redo the run if needed
+- 2026-12-10 18:15 | E4 run 2 | Edge, Monica 9.0.24 (automated via DevTools protocol) | 5 KB | notes: ERROR TimeoutError('Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator("textarea:visible, input[plac - check the transcript, redo the run if needed

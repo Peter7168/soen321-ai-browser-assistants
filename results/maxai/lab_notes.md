@@ -1,0 +1,7 @@
+- 2026-12-10 17:22 | E0 run 1 | Edge 158.0.4370.61 | 20474 KB | notes: 
+- 2026-12-10 17:29 | E0 run 2 | Edge 158.0.4370.61 | 85912 KB | notes: 
+- 2026-12-10 18:29 | E1 run 1 | Edge, MaxAI 8.37.5 (automated via DevTools protocol) | 1245 KB | notes: ERROR RuntimeError('the extension did not accept the prompt after 60 s') - check the transcript, redo the run if needed
+- 2026-12-10 18:50 | E1 run 1 | Edge, MaxAI 8.37.5 (automated via DevTools protocol) | 1274 KB | notes: run by tools/auto_ext.py
+- 2026-12-10 18:54 | E2 run 1 | Edge, MaxAI 8.37.5 (automated via DevTools protocol) | 2366 KB | notes: run by tools/auto_ext.py
+- 2026-12-10 18:56 | E3 run 1 | Edge, MaxAI 8.37.5 (automated via DevTools protocol) | 693 KB | notes: run by tools/auto_ext.py
+- 2026-12-10 18:57 | E4 run 1 | Edge, MaxAI 8.37.5 (automated via DevTools protocol) | 691 KB | notes: run by tools/auto_ext.py

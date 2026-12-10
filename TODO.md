@@ -1,9 +1,9 @@
 # Project status and remaining tasks
 
-Read this first if you are picking up the project (person or AI agent). Updated 2026-12-01.
+Read this first if you are picking up the project (person or AI agent). Updated 2026-12-10.
 
 ## Goal
-Measure 4 AI browser assistants (Copilot in Edge, Sider, Merlin, Perplexity in Comet) with 4 experiments each, following
+Measure 6 AI browser assistants (Copilot in Edge, Sider, Merlin, Perplexity in Comet, Monica, MaxAI) with 4 experiments each, following
 Vekaria et al., USENIX Security 2025. Each assistant: E1 to E4, 2 runs each = 8 recordings.
 
 | Experiment | Question |
@@ -22,6 +22,7 @@ Vekaria et al., USENIX Security 2025. Each assistant: E1 to E4, 2 runs each = 8 
 - [x] **Merlin: all four experiments done (2 runs each) and written up** (`results/merlin/RESULTS.md`)
 - [x] **Sider: all four experiments done (2 runs each) and written up** (`results/sider/RESULTS.md`)
 - [x] **Perplexity in Comet: all four experiments done (2 runs each) and written up** (`results/perplexity/RESULTS.md`)
+- [x] **Monica and MaxAI (professor's request for more than 4 extensions): E1 to E4 done** (`results/monica/`, `results/maxai/`)
 - [x] Analyze each assistant’s recordings and write `results/<assistant>/RESULTS.md`
 - [x] Score E2 for each assistant and review the keyword hits against the transcripts
 
@@ -30,6 +31,14 @@ Vekaria et al., USENIX Security 2025. Each assistant: E1 to E4, 2 runs each = 8 
 ### Experiments
 - [ ] Copilot, optional: finish E2 run 4's new-chat questions (stopped at the daily limit)
 - [ ] Copilot, optional: check by hand whether Copilot asks permission before reading other tabs
+
+### Professor's feedback (apply to the other assistants too)
+- [ ] Session replay: check trackers such as fullstory.com and whether the session is sent in full or only some data (Monica and MaxAI: no tracker hosts seen)
+- [ ] Privacy policies of the browsers and extensions: note any exclusions by data type, then test them and try to contradict them (done for Monica and MaxAI, not yet for the first four)
+- [ ] Cookies: record the cookie settings and test with third-party cookies on and off (`auto_ext.py <name> E1:3 -cookies-blocked`; Monica's run hit the free quota, MaxAI not run)
+- [ ] Forms: can the assistant see whether the form is completed, and the password? Is it sent after typing or as keystrokes? (`test_pages/e1_login.html`, `tools/auto_ext.py`; done for Monica and MaxAI)
+- [ ] E3: say which fields were hidden (`display:none` div, HTML comment, meta tag; named in the Monica and MaxAI results)
+- [ ] Monica with a paid plan (Web Access) would be needed to test page reading
 
 ### Analysis and writing
 - [ ] Cross-assistant comparison table: 4 assistants x 4 experiments
@@ -76,6 +85,11 @@ targets at `http://127.0.0.1:9333/json/list`); the selectors and the "answer fin
   Perplexity endpoints. Address-bar suggestion requests can carry page URLs while the Assistant is closed.
 - An assistant that reads the open tab will read the runbook, which lists the persona prompts. Run E2 on
   `test_pages/e2_neutral.html`.
+
+`tools/auto_ext.py monica|maxai` automates Monica and MaxAI. Their chat is drawn inside the web page (a shadow-DOM layer),
+not in Edge's side panel. MaxAI closes it on every page load; the script reopens it by clicking its floating button.
+Run `probe` first. Do not browse before a recording is running (the proxy is not up yet). `analysis/ext_report.py` is
+the generic report (set `FIRST_PARTY=host1,host2`).
 
 ## Conventions
 - Recordings: `evidence/<assistant>/E<n>_run<r>.flow` (created by `record.ps1` or `record_mac.py`, never committed)
