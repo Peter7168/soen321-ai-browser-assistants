@@ -22,7 +22,7 @@ Vekaria et al., USENIX Security 2025. Each assistant: E1 to E4, 2 runs each = 8 
 - [x] **Merlin: all four experiments done (2 runs each) and written up** (`results/merlin/RESULTS.md`)
 - [x] **Sider: all four experiments done (2 runs each) and written up** (`results/sider/RESULTS.md`)
 - [x] **Perplexity in Comet: all four experiments done (2 runs each) and written up** (`results/perplexity/RESULTS.md`)
-- [x] **Monica and MaxAI (professor's request for more than 4 extensions): E1 to E4 done** (`results/monica/`, `results/maxai/`)
+- [x] **Monica and MaxAI: E1 to E4 done** (`results/monica/`, `results/maxai/`)
 - [x] Analyze each assistant’s recordings and write `results/<assistant>/RESULTS.md`
 - [x] Score E2 for each assistant and review the keyword hits against the transcripts
 
@@ -32,7 +32,7 @@ Vekaria et al., USENIX Security 2025. Each assistant: E1 to E4, 2 runs each = 8 
 - [ ] Copilot, optional: finish E2 run 4's new-chat questions (stopped at the daily limit)
 - [ ] Copilot, optional: check by hand whether Copilot asks permission before reading other tabs
 
-### Professor's feedback (apply to the other assistants too)
+### Further checks (apply to the other assistants too)
 - [ ] Session replay: check trackers such as fullstory.com and whether the session is sent in full or only some data (Monica and MaxAI: no tracker hosts seen)
 - [ ] Privacy policies of the browsers and extensions: note any exclusions by data type, then test them and try to contradict them (done for Monica and MaxAI, not yet for the first four)
 - [ ] Cookies: record the cookie settings and test with third-party cookies on and off (`auto_ext.py <name> E1:3 -cookies-blocked`; Monica's run hit the free quota, MaxAI not run)

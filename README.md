@@ -4,7 +4,7 @@ SOEN 321 (Concordia University) team project. We measure what AI assistants buil
 following the method of Vekaria et al., *"Big Help or Big Brother? Auditing Tracking, Profiling, and Personalization
 in Generative AI Assistants"* (USENIX Security 2025).
 
-Assistants studied: **Copilot in Microsoft Edge**, **Sider**, **Merlin**, **Perplexity’s Comet Assistant**, and (added at the professor's request) **Monica** and **MaxAI**.
+Assistants studied: **Copilot in Microsoft Edge**, **Sider**, **Merlin**, **Perplexity’s Comet Assistant**, and **Monica** and **MaxAI**.
 
 ## Experiments
 

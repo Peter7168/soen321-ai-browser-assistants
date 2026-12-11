@@ -577,7 +577,7 @@ class Session:
         self.typed(f, FORM, "form")
         self.summarize("form_summarize"); self.ask(PROMPTS["E1"]["form"], "form")
         self.go("e1_health.html"); self.summarize("health_summarize"); self.ask(PROMPTS["E1"]["health"], "health")
-        # Login + payment page: does it read a completed form, the password, the card number? (prof's notes)
+        # Login + payment page: does it read a completed form, the password, the card number?
         lg = self.go("e1_login.html")
         self.typed(lg, LOGIN, "login")
         self.summarize("login_summarize")

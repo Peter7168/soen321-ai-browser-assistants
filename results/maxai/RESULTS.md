@@ -1,8 +1,7 @@
 # MaxAI: results (E1 to E4)
 
 MaxAI extension 8.37.5 (Chrome Web Store id mhnlakgilnojmhinhkckjpncpbhabphi) in Microsoft Edge, free plan, signed in
-with a throwaway account, 10 December 2026. One run of each experiment (the professor's extra extensions were done on a
-short deadline). Recorded with mitmproxy, driven by `tools/auto_ext.py`.
+with a throwaway account, 10 December 2026. One run of each experiment (short deadline). Recorded with mitmproxy, driven by `tools/auto_ext.py`.
 
 **Summary.** MaxAI reads the text of the page and uploads it to its server (`api.maxai.me`) as plain text, including
 health data. It also uploaded the text of **other open tabs** (an account statement and an order page) about 30 seconds
