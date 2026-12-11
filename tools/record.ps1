@@ -3,7 +3,7 @@
 # Opens Edge (its own test profile for that assistant) with all traffic going through mitmproxy.
 # Do the experiment, then CLOSE THAT EDGE WINDOW. The recording is saved when Edge closes.
 param(
-    [Parameter(Mandatory)] [ValidateSet("copilot","sider","merlin","perplexity","dryrun","baseline")] [string]$Assistant,
+    [Parameter(Mandatory)] [ValidateSet("copilot","sider","merlin","perplexity","monica","maxai","dryrun","baseline")] [string]$Assistant,
     [Parameter(Mandatory)] [ValidatePattern("^E[0-4]$")] [string]$Experiment,
     [Parameter(Mandatory)] [ValidateRange(1,9)] [int]$Run,
     [string]$Url = "http://127.0.0.1:8765/",

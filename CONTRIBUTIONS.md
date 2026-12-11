@@ -9,6 +9,8 @@
 - Automated the Copilot in Edge experiments over Edge's DevTools protocol (`tools/auto_copilot.py`)
 - Ran E1 to E4 on Copilot in Edge, analyzed the recordings and wrote up the results (`results/copilot/`)
 - Set up this repository
+- Added Monica and MaxAI: ran E1 to E4, analyzed the recordings and wrote up the results (`results/monica/`, `results/maxai/`)
+- Wrote the automation for chats drawn inside the page (`tools/auto_ext.py`), the login-and-payment test page for the password and keystroke question (`test_pages/e1_login.html`) and the generic analysis script (`analysis/ext_report.py`)
 
 ## Andrii
 -

@@ -4,7 +4,7 @@ SOEN 321 (Concordia University) team project. We measure what AI assistants buil
 following the method of Vekaria et al., *"Big Help or Big Brother? Auditing Tracking, Profiling, and Personalization
 in Generative AI Assistants"* (USENIX Security 2025).
 
-Assistants studied: **Copilot in Microsoft Edge**, **Sider**, **Merlin** and **Perplexity’s Comet Assistant**.
+Assistants studied: **Copilot in Microsoft Edge**, **Sider**, **Merlin**, **Perplexity’s Comet Assistant**, and **Monica** and **MaxAI**.
 
 ## Experiments
 
@@ -28,6 +28,7 @@ tools/        recording toolkit (Windows and macOS with mitmproxy)
   auto_copilot.py runs E1-E4 on Copilot in Edge automatically over the DevTools protocol
   auto_merlin.py  runs E1-E4 on the Merlin extension automatically (same approach)
   auto_sider.py   runs E1-E4 on the Sider extension automatically (same approach; `probe` mode to check it first)
+  auto_ext.py     runs E1-E4 on Monica or MaxAI (`auto_ext.py monica|maxai probe` first); handles chats drawn inside the page
   record_mac.py   records a manual run in Comet or Edge on macOS using a dedicated test profile
 test_pages/   runbook page with every prompt, the E1-E4 test pages, markers.csv
 analysis/     analysis scripts (generic marker search, per-assistant reports, E2 scoring)
@@ -43,6 +44,8 @@ Copilot in Edge is done; see [results/copilot/RESULTS.md](results/copilot/RESULT
 Merlin is done; see [results/merlin/RESULTS.md](results/merlin/RESULTS.md).
 Sider is done; see [results/sider/RESULTS.md](results/sider/RESULTS.md).
 Perplexity in Comet is done. See [results/perplexity/RESULTS.md](results/perplexity/RESULTS.md).
+Monica is done (free plan: it could not read pages): [results/monica/RESULTS.md](results/monica/RESULTS.md).
+MaxAI is done (one run each): [results/maxai/RESULTS.md](results/maxai/RESULTS.md).
 
 ## Not in this repository
 
